@@ -1,0 +1,57 @@
+:root {
+  --bg-main: #1b1a42;
+  --gradient-start: #6b0fc1;
+  --gradient-end: #28045d;
+  --accent: #0ba1de;
+  --text-light: #ffffff;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-light);
+  font-family: "Poppins", sans-serif;
+}
+.myNavbar {
+  background: linear-gradient(
+    120deg,
+    var(--gradient-start),
+    var(--gradient-end)
+  );
+  box-shadow: 0 4px 12px rgba(62, 62, 62, 0.3);
+  transition: background 0.8s ease;
+}
+
+/*Animazione navbar ?
+.myNavbar {
+  background: linear-gradient(270deg, #3f0b6f, #400d8b, #034f6c, #3f0b6f);
+  background-size: 800% 800%;
+  animation: gradientMove 8s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+  */
+
+.myNavbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.myNavbar .nav-link:hover,
+.nav-icon:hover {
+  transform: scale(1.1);
+  color: var(--accent);
+}
+
+.myNavbar .nav-link.active {
+  color: var(--accent);
+}
+.nav-icon {
+  font-size: 1.6rem;
+  vertical-align: middle;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
